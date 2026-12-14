@@ -16,7 +16,7 @@ Publications and Working Papers
 
 2. **[Design Experiments to Compare Multi-armed Bandit Algorithms](https://arxiv.org/abs/2603.05919)**  
    **Huiling Meng**, Ningyuan Chen, Xuefeng Gao  
-   **Job Market Paper.** Under review at *Operations Research*.  
+   Under review at *Operations Research*.  
    *Third Prize, 2026 POMS China Best Student Paper Competition.*
 
 3. **[Reinforcement Learning for Continuous-Time Jump Markov Decision Processes with Applications to Network Dynamic Pricing](https://arxiv.org/abs/2608.20680)**  
